@@ -6,28 +6,28 @@
   "games": [
     {
       "slug": "2026-11-18-sheet-b",
-      "run": "rcc-b-1118-v2",
+      "run": "rcc-b-1118-v3",
       "date": "2026-11-18",
       "league": "Wednesday competitive",
       "note": "A six-end game."
     },
     {
       "slug": "2026-11-04-sheet-a",
-      "run": "rcc-1104-v18",
+      "run": "rcc-1104-v19",
       "date": "2026-11-04",
       "league": "Wednesday competitive",
       "note": "The stream stopped with five rocks left in the 8th end."
     },
     {
       "slug": "2026-11-11-sheet-c",
-      "run": "rcc-c-1111-v12",
+      "run": "rcc-c-1111-v13",
       "date": "2026-11-11",
       "league": "Wednesday competitive",
       "note": ""
     },
     {
       "slug": "2026-11-09-sheet-d",
-      "run": "rcc-d-1109-v11",
+      "run": "rcc-d-1109-v12",
       "date": "2026-11-09",
       "league": "Monday open",
       "note": "A seven-end game.",
@@ -38,14 +38,14 @@
     },
     {
       "slug": "2026-10-28-sheet-b",
-      "run": "rcc-b-1028-v9",
+      "run": "rcc-b-1028-v10",
       "date": "2026-10-28",
       "league": "Wednesday competitive",
       "note": "The last rock was never thrown."
     },
     {
       "slug": "2026-10-21-sheet-a",
-      "run": "rcc-a-1021-v2",
+      "run": "rcc-a-1021-v3",
       "date": "2026-10-21",
       "league": "Wednesday competitive",
       "note": ""
