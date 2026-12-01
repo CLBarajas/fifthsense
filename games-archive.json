@@ -1,0 +1,18 @@
+{
+  "note": "Games taken off the site, kept to put back: move an entry into games.json's \"games\" and run build.py.",
+  "games": [
+    {
+      "slug": "2026-11-09-sheet-d",
+      "run": "rcc-d-1109-v12",
+      "date": "2026-11-09",
+      "league": "Monday open",
+      "note": "A seven-end game.",
+      "teams": {
+        "red": null,
+        "yellow": null
+      },
+      "archived": "2026-12-01",
+      "why": "Sheet D's release-line figures miss the broom by about twice the other sheets' (not traced); off the site until Chris has played on sheet D."
+    }
+  ]
+}
